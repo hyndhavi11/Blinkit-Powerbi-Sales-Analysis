@@ -108,6 +108,6 @@ Through this project, I gained experience in:
 
 ## 🔗 Author
 
-**Your Name**
+** Hyndhavi Mupparapu **
 
 If you found this project useful, feel free to ⭐ the repository.
